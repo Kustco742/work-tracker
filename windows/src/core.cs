@@ -108,7 +108,7 @@ namespace WorkTracker
             return (long)(DateTime.UtcNow - new DateTime(1970, 1, 1, 0, 0, 0, DateTimeKind.Utc)).TotalSeconds;
         }
 
-        public static string DefaultConf = "Premiere|Premiere~Adobe Premiere Pro|p0\nAfter Effects|After Effects~AfterFX|p1\n";
+        public static string DefaultConf = "";
 
         public static List<AppDef> ReadConf(string conf)
         {

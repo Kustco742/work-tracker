@@ -19,7 +19,7 @@ THR=180   # seconds without keyboard/mouse inside a tracked app = idle
 GAP=600   # pause in OTHER apps (reference video, chat...) that still counts as part of the work
 
 mkdir -p "$CACHE" "$LOGDIR"
-[ -f "$CONF" ] || printf 'Premiere|Premiere|p0\nAfter Effects|After Effects|p1\n' > "$CONF"
+[ -f "$CONF" ] || : > "$CONF"
 
 LOCK="$DIR/.build.lock"
 tries=0

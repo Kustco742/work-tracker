@@ -1,6 +1,6 @@
 # Work Tracker
 
-A small time tracker for creative apps (macOS and Windows). It counts **real work** only: the app is in front **and** you touched the keyboard or mouse in the last 3 minutes. Open-but-idle Premiere or After Effects does not count.
+A small time tracker for any app you work in (macOS and Windows). It counts **real work** only: the app is in front **and** you touched the keyboard or mouse in the last 3 minutes. An open-but-idle editor does not count. Nothing is tracked by default: you pick the apps (and websites) with `+`.
 
 <p>
 <img src="docs/day-dark.png" width="230"> <img src="docs/week-dark.png" width="230"> <img src="docs/hover-dark.png" width="230">

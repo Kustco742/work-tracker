@@ -20,7 +20,7 @@ Get-ChildItem $dir -File | Unblock-File -ErrorAction SilentlyContinue
 
 $conf = Join-Path $dir 'apps.conf'
 if (-not (Test-Path $conf)) {
-    [System.IO.File]::WriteAllText($conf, "Premiere|Premiere~Adobe Premiere Pro|p0`nAfter Effects|After Effects~AfterFX|p1`n")
+    [System.IO.File]::WriteAllText($conf, "")
 }
 Get-ChildItem (Join-Path $dir 'cache') -Filter *.tsv | Remove-Item -Force -ErrorAction SilentlyContinue
 

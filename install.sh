@@ -20,7 +20,7 @@ fi
 cp "$ROOT/src/tracker.sh" "$ROOT/src/build.sh" "$ROOT/src/index.html" "$ROOT/uninstall.sh" "$DIR/"
 cp "$ROOT/assets/icon.png" "$DIR/icon.png"
 chmod +x "$DIR/tracker.sh" "$DIR/build.sh" "$DIR/uninstall.sh"
-[ -f "$DIR/apps.conf" ] || printf 'Premiere|Premiere|p0\nAfter Effects|After Effects|p1\n' > "$DIR/apps.conf"
+[ -f "$DIR/apps.conf" ] || : > "$DIR/apps.conf"
 rm -f "$DIR/cache/"*.tsv 2>/dev/null || true
 
 # ---- the app: ~/Applications/Work Tracker.app ----

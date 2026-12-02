@@ -228,7 +228,7 @@ function dayView(){
   var r=totals(list);
   var h='<div class="big">'+fmt(r.sum)+'</div><div class="apps">'+
     apps().map(function(a,i){return chip(a,i,' <b>'+fmt(r.t[a.id]||0)+'</b>')}).join('')+'</div>';
-  if(!apps().length)return h+'<p class="empty">'+(NATIVE?'Нажми + и добавь приложение или сайт, время в которых нужно считать.':'Нет отслеживаемых приложений.')+'</p>';
+  if(!apps().length)return h+'<p class="empty">Нажми + и добавь приложение или сайт, время в которых нужно считать.</p>';
   if(!list.length)return h+'<p class="empty">Сессий нет</p>';
   var groups=[];
   list.forEach(function(s){
